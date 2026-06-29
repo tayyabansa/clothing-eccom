@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Linen Suit - The Collection | Aura & Loom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#121212', secondary: '#F9F8F6', accent: '#C5A059', 'text-main': '#1A1A1A', 'text-muted': '#64748B' },
+                    fontFamily: { sans: ['Outfit', 'sans-serif'], serif: ['Playfair Display', 'serif'] },
+                }
+            }
+        }
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-secondary text-text-main pt-32">
+
+    <!-- Sticky Navbar -->
+    <nav class="fixed top-0 left-0 w-full z-50 transition-all duration-500 py-6 px-6 md:px-12 flex items-center justify-between glass-nav">
+        <button id="menu-btn" class="md:hidden text-2xl"><i class="ri-menu-line"></i></button>
+        <div class="hidden md:flex items-center space-x-10 text-[11px] uppercase tracking-[0.15em] font-medium">
+            <a href="shop.html" class="btn-premium">Collections</a>
+            <a href="new-arrivals.html" class="btn-premium text-accent font-semibold">New In</a>
+            <a href="about.html" class="btn-premium">Le Maison</a>
+        </div>
+        <a href="index.html" class="absolute left-1/2 -translate-x-1/2 text-2xl md:text-3xl font-serif tracking-tighter">
+            Aura <span class="text-accent italic">&</span> Loom
+        </a>
+        <div class="flex items-center space-x-6 md:space-x-8 text-lg md:text-xl">
+            <a href="wishlist.html" class="relative group"><i class="ri-heart-line group-hover:ri-heart-fill"></i></a>
+            <a href="cart.html" class="relative"><i class="ri-shopping-bag-line"></i></a>
+        </div>
+    </nav>
+
+    <!-- Product Detail Content -->
+    <main class="max-w-[1600px] mx-auto px-6 md:px-12 py-12">
+        <div class="flex flex-col lg:flex-row gap-16">
+            
+            <!-- Left: Image Gallery -->
+            <div class="lg:w-3/5 grid grid-cols-1 md:grid-cols-2 gap-4 reveal">
+                <div class="aspect-[3/4] overflow-hidden bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1594932224010-35384666f7f2?auto=format&fit=crop&q=80&w=1920" class="w-full h-full object-cover">
+                </div>
+                <div class="aspect-[3/4] overflow-hidden bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&q=80&w=1920" class="w-full h-full object-cover">
+                </div>
+                <div class="aspect-[3/4] overflow-hidden bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1594931.32c51-5b128522e85a?auto=format&fit=crop&q=80&w=1920" onerror="this.src='https://images.unsplash.com/photo-1594932224010-35384666f7f2?auto=format&fit=crop&q=80&w=1920'" class="w-full h-full object-cover">
+                </div>
+                <div class="aspect-[3/4] overflow-hidden bg-gray-100">
+                    <img src="https://images.unsplash.com/photo-1534030347209-467a5b0ad3e6?auto=format&fit=crop&q=80&w=1920" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+            <!-- Right: Product Info -->
+            <div class="lg:w-2/5 sticky top-40 h-fit reveal" style="transition-delay: 200ms;">
+                <div class="mb-8">
+                    <p class="text-[10px] uppercase tracking-[0.4em] text-text-muted mb-4">Tailored Selection</p>
+                    <h1 class="text-4xl md:text-5xl font-serif mb-6 leading-tight">Premium Linen Suit <br> <span class="italic text-accent">in Bone</span></h1>
+                    <div class="flex items-center space-x-4 mb-8">
+                        <span class="text-2xl font-medium">$1,250.00</span>
+                        <span class="text-[10px] uppercase tracking-widest text-text-muted">Import Duties Included</span>
+                    </div>
+                </div>
+
+                <!-- Description -->
+                <div class="mb-12 border-t border-black/5 pt-8">
+                    <h3 class="text-[11px] uppercase tracking-widest font-bold mb-4">The Narrative</h3>
+                    <p class="text-sm text-text-muted leading-relaxed">
+                        Exquisitely tailored from premium Italian linen, this two-piece suit embodies the Aura & Loom philosophy of understated luxury. Featuring a structured shoulder and a slightly tapered waist, it offers a contemporary silhouette suitable for both gala evenings and high-profile luncheons.
+                    </p>
+                </div>
+
+                <!-- Color Selection -->
+                <div class="mb-10">
+                    <h3 class="text-[11px] uppercase tracking-widest font-bold mb-6">Select Palette</h3>
+                    <div class="flex space-x-4">
+                        <button class="w-8 h-8 rounded-full bg-secondary border-2 border-primary  ring-2 ring-transparent transition-all"></button>
+                        <button class="w-8 h-8 rounded-full bg-primary border border-black/10"></button>
+                        <button class="w-8 h-8 rounded-full bg-[#C5A059] border border-black/10"></button>
+                    </div>
+                </div>
+
+                <!-- Size Selection -->
+                <div class="mb-12">
+                    <div class="flex justify-between items-center mb-6">
+                        <h3 class="text-[11px] uppercase tracking-widest font-bold">Select Proportion</h3>
+                        <button class="text-[10px] border-b border-text-muted text-text-muted">Size Guide</button>
+                    </div>
+                    <div class="grid grid-cols-4 gap-3 text-sm">
+                        <button class="border border-black/10 py-3 hover:border-black transition-all">46</button>
+                        <button class="border border-black py-3 bg-primary text-white">48</button>
+                        <button class="border border-black/10 py-3 hover:border-black transition-all">50</button>
+                        <button class="border border-black/10 py-3 hover:border-black transition-all">52</button>
+                    </div>
+                </div>
+
+                <!-- Actions -->
+                <div class="flex gap-4">
+                    <button class="flex-1 bg-primary text-white py-5 text-[11px] uppercase tracking-widest font-bold hover:bg-accent transition-all duration-700">Add to Bag</button>
+                    <button class="w-16 border border-black/10 flex items-center justify-center hover:border-black transition-all wishlist-toggle">
+                        <i class="ri-heart-line text-xl"></i>
+                    </button>
+                </div>
+
+                <!-- Additional Info Accordion -->
+                <div class="mt-16 border-t border-black/10">
+                    <details class="group border-b border-black/5">
+                        <summary class="flex justify-between items-center py-6 cursor-pointer list-none">
+                            <span class="text-[11px] uppercase tracking-widest font-bold">Fabric & Care</span>
+                            <i class="ri-add-line transition-transform group-open:rotate-45"></i>
+                        </summary>
+                        <div class="pb-6 text-xs text-text-muted leading-loose">
+                            100% Organic Italian Linen. Internal lining in blended silk. 
+                            Dry clean only by specialists. Steam at low temperature.
+                        </div>
+                    </details>
+                    <details class="group border-b border-black/5">
+                        <summary class="flex justify-between items-center py-6 cursor-pointer list-none">
+                            <span class="text-[11px] uppercase tracking-widest font-bold">Shipping & Returns</span>
+                            <i class="ri-add-line transition-transform group-open:rotate-45"></i>
+                        </summary>
+                        <div class="pb-6 text-xs text-text-muted leading-loose">
+                            Complimentary shipping globally. Returns accepted within 14 days of delivery in original packaging. 
+                            Sustainability: Carbon-neutral logistics.
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </div>
+
+        <!-- Related Items -->
+        <section class="mt-40 border-t border-black/5 pt-24 reveal">
+            <h2 class="text-4xl font-serif text-center mb-16 italic">Complete The Look</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- Related 1 -->
+                <div class="product-card">
+                    <div class="aspect-[3/4] overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&q=80&w=1920" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-lg font-serif">Suede Derby Boots</h4>
+                    <p class="text-sm">$450.00</p>
+                </div>
+                <!-- Related 2 -->
+                <div class="product-card">
+                    <div class="aspect-[3/4] overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&q=80&w=1920" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-lg font-serif">Structure Silk Scarf</h4>
+                    <p class="text-sm">$120.00</p>
+                </div>
+                <!-- Related 3 -->
+                <div class="product-card">
+                    <div class="aspect-[3/4] overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?auto=format&fit=crop&q=80&w=1974" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-lg font-serif">Velvet Midnight Gown</h4>
+                    <p class="text-sm">$1,450.00</p>
+                </div>
+                <!-- Related 4 -->
+                <div class="product-card">
+                    <div class="aspect-[3/4] overflow-hidden mb-4">
+                        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=2070" class="w-full h-full object-cover">
+                    </div>
+                    <h4 class="text-lg font-serif">Signature Tote</h4>
+                    <p class="text-sm">$1,890.00</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Simple Footer -->
+    <footer class="bg-primary text-white py-12 px-6 text-center text-[10px] tracking-widest uppercase">
+        <a href="index.html" class="font-serif text-xl normal-case block mb-4">Aura & Loom</a>
+        © 2026 Crafted for the few.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

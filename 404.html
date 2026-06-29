@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost Narratives | Aura & Loom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#121212', secondary: '#F9F8F6', accent: '#C5A059', 'text-main': '#1A1A1A', 'text-muted': '#64748B' },
+                    fontFamily: { sans: ['Outfit', 'sans-serif'], serif: ['Playfair Display', 'serif'] },
+                }
+            }
+        }
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-primary h-screen overflow-hidden flex items-center justify-center text-white">
+
+    <div class="text-center px-6 reveal">
+        <span class="text-[10px] uppercase tracking-[0.5em] text-accent font-bold mb-8 block">Error Protocol 404</span>
+        <h1 class="text-7xl md:text-9xl font-serif italic mb-12">Lost In <br> Elegance.</h1>
+        <p class="text-sm text-white/50 max-w-sm mx-auto leading-relaxed mb-16 tracking-widest">
+            The coordinate you requested does not exist in our current collection or has been archived permanently.
+        </p>
+        <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+            <a href="index.html" class="px-12 py-5 bg-white text-primary text-[10px] uppercase tracking-widest font-bold hover:bg-accent transition-all duration-700">Return to Home</a>
+            <a href="shop.html" class="px-12 py-5 border border-white/20 text-white text-[10px] uppercase tracking-widest font-bold hover:bg-white hover:text-primary transition-all duration-700">Explore Collections</a>
+        </div>
+        
+        <div class="mt-40 opacity-10 font-serif text-2xl tracking-[2em] uppercase whitespace-nowrap">
+            Aura & Loom Aura & Loom Aura & Loom
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

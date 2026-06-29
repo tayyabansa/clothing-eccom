@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+:root {
+    --primary: #121212;
+    --secondary: #F9F8F6;
+    --accent: #C5A059;
+    --text-main: #1A1A1A;
+    --text-muted: #64748B;
+    --white: #FFFFFF;
+    --glass: rgba(255, 255, 255, 0.8);
+    --border: rgba(0, 0, 0, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--secondary);
+    color: var(--text-main);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-serif {
+    font-family: 'Playfair Display', serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+::-webkit-scrollbar-track {
+    background: var(--secondary);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+}
+
+/* Animations: Fade-and-Scale */
+.reveal {
+    opacity: 0;
+    transform: scale(0.95) translateY(20px);
+    transition: all 1s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+}
+
+/* Premium Button Transitions */
+.btn-premium {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s ease;
+}
+
+.btn-premium::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 1px;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.4s ease;
+}
+
+.btn-premium:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+/* Glassmorphism Classes */
+.glass-nav {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+/* Mobile Filter Drawer */
+.filter-drawer {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--white);
+    z-index: 100;
+    transform: translateX(100%);
+    transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.filter-drawer.open {
+    transform: translateX(0);
+}
+
+/* Product Card Hover */
+.product-card .secondary-img {
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.product-card:hover .secondary-img {
+    opacity: 1;
+}
+
+.product-card:hover .primary-img {
+    opacity: 0;
+}
+
+/* Custom Grids */
+.editorial-grid {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 2rem;
+}
+
+@media (max-width: 768px) {
+    .editorial-grid {
+        display: flex;
+        flex-direction: column;
+    }
+}

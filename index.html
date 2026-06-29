@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura & Loom | Luxury Fashion & Editorial Collection</title>
+    <meta name="description" content="Discover Aura & Loom, where high-end fashion meets editorial elegance. Shop our curated collection of premium clothing.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#121212',
+                        secondary: '#F9F8F6',
+                        accent: '#C5A059',
+                        'text-main': '#1A1A1A',
+                        'text-muted': '#64748B',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-secondary text-text-main">
+
+    <!-- Premium Announcement Bar -->
+    <div class="bg-primary text-white py-2 px-4 text-center text-[10px] uppercase tracking-[0.2em] font-light">
+        Complimentary Global Shipping on Orders Over $500 • New Spring Collection Now Live
+    </div>
+
+    <!-- Sticky Navbar -->
+    <nav class="fixed top-0 left-0 w-full z-50 transition-all duration-500 py-6 px-6 md:px-12 flex items-center justify-between">
+        <!-- Mobile Menu Toggle -->
+        <button id="menu-btn" class="md:hidden text-2xl">
+            <i class="ri-menu-line"></i>
+        </button>
+
+        <!-- Navigation Links (Left) -->
+        <div class="hidden md:flex items-center space-x-10 text-[11px] uppercase tracking-[0.15em] font-medium">
+            <a href="shop.html" class="btn-premium">Collections</a>
+            <a href="new-arrivals.html" class="btn-premium text-accent font-semibold">New In</a>
+            <a href="about.html" class="btn-premium">Le Maison</a>
+        </div>
+
+        <!-- Logo -->
+        <a href="index.html" class="absolute left-1/2 -translate-x-1/2 text-2xl md:text-3xl font-serif tracking-tighter">
+            Aura <span class="text-accent italic">&</span> Loom
+        </a>
+
+        <!-- Icons (Right) -->
+        <div class="flex items-center space-x-6 md:space-x-8 text-lg md:text-xl">
+            <a href="#" class="hidden md:block hover:text-accent transition-colors"><i class="ri-search-line"></i></a>
+            <a href="login.html" class="hover:text-accent transition-colors"><i class="ri-user-line"></i></a>
+            <a href="wishlist.html" class="hover:text-accent transition-colors relative">
+                <i class="ri-heart-line"></i>
+                <span class="absolute -top-1 -right-1 bg-accent text-white text-[8px] w-3.5 h-3.5 flex items-center justify-center rounded-full">2</span>
+            </a>
+            <a href="cart.html" class="hover:text-accent transition-colors relative">
+                <i class="ri-shopping-bag-line"></i>
+                <span class="absolute -top-1 -right-1 bg-primary text-white text-[8px] w-3.5 h-3.5 flex items-center justify-center rounded-full font-bold">1</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="filter-drawer px-8 py-12 flex flex-col justify-between">
+        <div>
+            <div class="flex justify-between items-center mb-16">
+                <span class="font-serif text-xl">A&L</span>
+                <button id="close-menu" class="text-2xl"><i class="ri-close-line"></i></button>
+            </div>
+            <div class="flex flex-col space-y-8 text-2xl font-serif">
+                <a href="index.html">The Home</a>
+                <a href="shop.html">Shop All</a>
+                <a href="men.html">Men's Portfolio</a>
+                <a href="women.html">Women's Edit</a>
+                <a href="new-arrivals.html">Arrivals</a>
+                <a href="sale.html" class="text-accent">Summer Sale</a>
+            </div>
+        </div>
+        <div class="border-t border-black/5 pt-8">
+            <div class="flex space-x-6 text-xl mb-4">
+                <i class="ri-instagram-line"></i>
+                <i class="ri-twitter-x-line"></i>
+                <i class="ri-pinterest-line"></i>
+            </div>
+            <p class="text-[10px] uppercase tracking-widest text-text-muted">Customer Care • Store Locator</p>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Luxury Hero Section -->
+        <section class="h-screen w-full relative overflow-hidden">
+            <div class="absolute inset-0 bg-black/30 z-10"></div>
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&q=80&w=2070" 
+                 alt="Luxury Fashion Hero" 
+                 class="absolute inset-0 w-full h-full object-cover">
+            
+            <div class="relative z-20 h-full flex flex-col items-center justify-center text-white px-6">
+                <span class="text-[12px] uppercase tracking-[0.4em] mb-6 reveal">Spring / Summer 2026</span>
+                <h1 class="text-6xl md:text-8xl lg:text-9xl font-serif text-center mb-12 reveal" style="transition-delay: 200ms;">
+                    Redefining <br> <span class="italic text-accent">Elegance</span>
+                </h1>
+                <div class="flex flex-wrap justify-center gap-6 reveal" style="transition-delay: 500ms;">
+                    <a href="women.html" class="px-10 py-4 bg-white text-primary text-[11px] uppercase tracking-widest font-semibold hover:bg-black hover:text-white transition-all duration-500">Shop Women's</a>
+                    <a href="men.html" class="px-10 py-4 border border-white text-white text-[11px] uppercase tracking-widest font-semibold hover:bg-white hover:text-primary transition-all duration-500">Shop Men's</a>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 animate-bounce text-white cursor-pointer opacity-50">
+                <i class="ri-arrow-down-line text-2xl"></i>
+            </div>
+        </section>
+
+        <!-- Brand Intro -->
+        <section class="py-24 px-6 md:px-12 text-center max-w-4xl mx-auto">
+            <h2 class="text-3xl md:text-5xl font-serif mb-8 reveal">A Legacy of Craftsmanship</h2>
+            <p class="text-lg text-text-muted leading-relaxed reveal" style="transition-delay: 200ms;">
+                In the heart of the modern fashion landscape, Aura & Loom represents the intersection of timeless silhouettes and contemporary flair. Every piece is woven with a story of luxury, designed for the discerning individual who values slow fashion and impeccable detail.
+            </p>
+        </section>
+
+        <!-- Featured Categories (Editorial Grid) -->
+        <section class="px-6 md:px-12 py-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Col 1 -->
+                <div class="lg:col-span-2 group relative overflow-hidden h-[600px] reveal">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&q=80&w=2070" 
+                         class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-105" alt="Haute Couture">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-12 text-white">
+                        <h3 class="text-4xl font-serif mb-4">Haute Couture</h3>
+                        <p class="text-sm tracking-widest mb-6 opacity-80 uppercase">Limited Edition Series</p>
+                        <a href="women.html" class="inline-block border-b border-white pb-1 text-[10px] uppercase tracking-widest self-start transition-all hover:pr-4">Explore Edit</a>
+                    </div>
+                </div>
+                <!-- Col 2 -->
+                <div class="group relative overflow-hidden h-[600px] reveal" style="transition-delay: 200ms;">
+                    <img src="https://images.unsplash.com/photo-1492281262445-cd4117dd272a?auto=format&fit=crop&q=80&w=1974" 
+                         class="w-full h-full object-cover transition-all duration-1000 group-hover:scale-105" alt="Essential Staples">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-12 text-white">
+                        <h3 class="text-4xl font-serif mb-4">Essentials</h3>
+                        <p class="text-sm tracking-widest mb-6 opacity-80 uppercase">Curated Minimalist Wardrobe</p>
+                        <a href="shop.html" class="inline-block border-b border-white pb-1 text-[10px] uppercase tracking-widest self-start transition-all hover:pr-4">Discover More</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Section -->
+        <section class="py-24 px-6 md:px-12 bg-white">
+            <div class="flex justify-between items-end mb-16 px-4">
+                <div>
+                    <h2 class="text-4xl font-serif mb-4 reveal">The Trending Edit</h2>
+                    <p class="text-text-muted text-sm uppercase tracking-widest reveal" style="transition-delay: 100ms;">Most Coveted Pieces of the Season</p>
+                </div>
+                <a href="shop.html" class="hidden md:block text-[11px] uppercase tracking-widest border-b border-primary pb-1 hover:text-accent hover:border-accent transition-all reveal">View All Products</a>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-12">
+                <!-- Product 1 -->
+                <div class="product-card reveal" style="transition-delay: 100ms;">
+                    <div class="relative overflow-hidden aspect-[3/4] mb-4 group">
+                        <span class="absolute top-4 left-4 bg-primary text-white text-[8px] uppercase px-3 py-1.5 z-10 tracking-widest">New</span>
+                        <button class="wishlist-toggle absolute top-4 right-4 text-xl z-20 hover:scale-110 transition-transform">
+                            <i class="ri-heart-line"></i>
+                        </button>
+                        <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=1920" 
+                             class="primary-img w-full h-full object-cover absolute transition-all duration-700" alt="Product Image">
+                        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&q=80&w=1920" 
+                             class="secondary-img w-full h-full object-cover absolute transition-all duration-700" alt="Alternate View">
+                        <div class="absolute bottom-4 left-4 right-4 translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                            <button class="w-full bg-white text-primary text-[10px] uppercase tracking-widest py-3 hover:bg-primary hover:text-white transition-all shadow-xl font-bold">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <p class="text-[10px] uppercase text-text-muted tracking-widest mb-1">Tailored Outerwear</p>
+                        <h4 class="text-lg font-serif mb-2">The Cashmere Overcoat</h4>
+                        <p class="text-sm font-medium">$890.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card reveal" style="transition-delay: 200ms;">
+                    <div class="relative overflow-hidden aspect-[3/4] mb-4 group">
+                        <button class="wishlist-toggle absolute top-4 right-4 text-xl z-20">
+                            <i class="ri-heart-line"></i>
+                        </button>
+                        <img src="https://images.unsplash.com/photo-1543076447-215ad9ba6923?auto=format&fit=crop&q=80&w=1920" 
+                             class="primary-img w-full h-full object-cover absolute transition-all duration-700" alt="Product Image">
+                        <img src="https://images.unsplash.com/photo-1549062572-544a64fb0c56?auto=format&fit=crop&q=80&w=1920" 
+                             class="secondary-img w-full h-full object-cover absolute transition-all duration-700" alt="Alternate View">
+                        <div class="absolute bottom-4 left-4 right-4 translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                            <button class="w-full bg-white text-primary text-[10px] uppercase tracking-widest py-3 hover:bg-primary hover:text-white transition-all shadow-xl font-bold font-bold">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <p class="text-[10px] uppercase text-text-muted tracking-widest mb-1">Accessories</p>
+                        <h4 class="text-lg font-serif mb-2">Structure Silk Scarf</h4>
+                        <p class="text-sm font-medium">$120.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card reveal" style="transition-delay: 300ms;">
+                    <div class="relative overflow-hidden aspect-[3/4] mb-4 group">
+                        <span class="absolute top-4 left-4 bg-accent text-white text-[8px] uppercase px-3 py-1.5 z-10 tracking-widest">Sale</span>
+                        <button class="wishlist-toggle absolute top-4 right-4 text-xl z-20">
+                            <i class="ri-heart-line"></i>
+                        </button>
+                        <img src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?auto=format&fit=crop&q=80&w=1974" 
+                             class="primary-img w-full h-full object-cover absolute transition-all duration-700" alt="Product Image">
+                        <img src="https://images.unsplash.com/photo-1552346154-21d32810abb1?auto=format&fit=crop&q=80&w=1920" 
+                             class="secondary-img w-full h-full object-cover absolute transition-all duration-700" alt="Alternate View">
+                        <div class="absolute bottom-4 left-4 right-4 translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                            <button class="w-full bg-white text-primary text-[10px] uppercase tracking-widest py-3 hover:bg-primary hover:text-white transition-all shadow-xl font-bold font-bold">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <p class="text-[10px] uppercase text-text-muted tracking-widest mb-1">Evening Wear</p>
+                        <h4 class="text-lg font-serif mb-2">Velvet Midnight Gown</h4>
+                        <p class="text-sm font-medium"><span class="line-through text-text-muted mr-2 font-normal">$1,450</span> $990.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card reveal" style="transition-delay: 400ms;">
+                    <div class="relative overflow-hidden aspect-[3/4] mb-4 group">
+                        <button class="wishlist-toggle absolute top-4 right-4 text-xl z-20">
+                            <i class="ri-heart-line"></i>
+                        </button>
+                        <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?auto=format&fit=crop&q=80&w=1920" 
+                             class="primary-img w-full h-full object-cover absolute transition-all duration-700" alt="Product Image">
+                        <img src="https://images.unsplash.com/photo-1605518216938-7c31b7b14ad0?auto=format&fit=crop&q=80&w=1920" 
+                             class="secondary-img w-full h-full object-cover absolute transition-all duration-700" alt="Alternate View">
+                        <div class="absolute bottom-4 left-4 right-4 translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                            <button class="w-full bg-white text-primary text-[10px] uppercase tracking-widest py-3 hover:bg-primary hover:text-white transition-all shadow-xl font-bold">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <p class="text-[10px] uppercase text-text-muted tracking-widest mb-1">Footwear</p>
+                        <h4 class="text-lg font-serif mb-2">Suede Derby Boots</h4>
+                        <p class="text-sm font-medium">$450.00</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:hidden mt-12 text-center">
+                <a href="shop.html" class="text-[10px] uppercase tracking-widest border-b border-primary pb-1">Browse All Collections</a>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="py-32 px-6 bg-secondary text-center">
+            <div class="max-w-2xl mx-auto reveal">
+                <span class="text-[10px] uppercase tracking-[0.4em] mb-6 block text-accent font-semibold">Stay Informed</span>
+                <h2 class="text-4xl md:text-5xl font-serif mb-8">Join The Inner Circle</h2>
+                <p class="text-text-muted mb-12">Receive exclusive access to new collections, editorial previews, and private events.</p>
+                <form class="flex flex-col md:flex-row items-center gap-4 max-w-lg mx-auto">
+                    <input type="email" placeholder="Your Email Address" class="w-full bg-transparent border-b border-black/10 py-3 px-2 focus:border-black outline-none transition-all text-sm">
+                    <button class="whitespace-nowrap px-10 py-4 bg-primary text-white text-[10px] uppercase tracking-widest font-bold hover:bg-accent transition-all duration-500">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white pt-24 pb-12 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-24 reveal">
+            <!-- Brand -->
+            <div class="col-span-2 lg:col-span-1">
+                <a href="index.html" class="text-3xl font-serif mb-8 block">Aura <span class="italic text-accent">&</span> Loom</a>
+                <p class="text-xs leading-loose text-white/50 max-w-[200px]">A commitment to timeless fashion, ethically sourced materials, and uncompromising luxury.</p>
+                <div class="mt-8 flex space-x-6 text-xl">
+                    <a href="#" class="hover:text-accent transition-all"><i class="ri-instagram-fill"></i></a>
+                    <a href="#" class="hover:text-accent transition-all"><i class="ri-youtube-fill"></i></a>
+                    <a href="#" class="hover:text-accent transition-all"><i class="ri-pinterest-fill"></i></a>
+                </div>
+            </div>
+
+            <!-- Boutique -->
+            <div>
+                <h5 class="text-[11px] uppercase tracking-widest mb-8 font-bold text-accent">La Boutique</h5>
+                <ul class="space-y-4 text-xs text-white/60">
+                    <li><a href="shop.html" class="hover:text-white transition-all">Collections Portfolio</a></li>
+                    <li><a href="new-arrivals.html" class="hover:text-white transition-all">Newest Arrivals</a></li>
+                    <li><a href="men.html" class="hover:text-white transition-all">Men's Portfolio</a></li>
+                    <li><a href="women.html" class="hover:text-white transition-all">Women's Portfolio</a></li>
+                    <li><a href="sale.html" class="hover:text-white transition-all">Archive Sale</a></li>
+                </ul>
+            </div>
+
+            <!-- Client Care -->
+            <div>
+                <h5 class="text-[11px] uppercase tracking-widest mb-8 font-bold text-accent">L'Assistance</h5>
+                <ul class="space-y-4 text-xs text-white/60">
+                    <li><a href="contact.html" class="hover:text-white transition-all">Contact Us</a></li>
+                    <li><a href="faq.html" class="hover:text-white transition-all">Common Queries</a></li>
+                    <li><a href="orders.html" class="hover:text-white transition-all">Track Order</a></li>
+                    <li><a href="shipping.html" class="hover:text-white transition-all">Shipping & Duties</a></li>
+                    <li><a href="returns.html" class="hover:text-white transition-all">Return Policy</a></li>
+                </ul>
+            </div>
+
+            <!-- Legal -->
+            <div>
+                <h5 class="text-[11px] uppercase tracking-widest mb-8 font-bold text-accent">Legal & Mission</h5>
+                <ul class="space-y-4 text-xs text-white/60">
+                    <li><a href="about.html" class="hover:text-white transition-all">Our Heritage</a></li>
+                    <li><a href="sustainability.html" class="hover:text-white transition-all">Sustainability</a></li>
+                    <li><a href="privacy.html" class="hover:text-white transition-all">Privacy Policy</a></li>
+                    <li><a href="terms.html" class="hover:text-white transition-all">Terms of Service</a></li>
+                    <li><a href="cookies.html" class="hover:text-white transition-all">Cookie Settings</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-center text-[10px] tracking-widest text-white/30 space-y-6 md:space-y-0">
+            <p>© 2026 AURA & LOOM INTERNATIONAL. ALL RIGHTS RESERVED.</p>
+            <div class="flex space-x-8">
+                <span>CURRENCY: USD ($)</span>
+                <span>LANGUAGE: ENGLISH</span>
+            </div>
+            <div class="flex space-x-6 text-2xl opacity-40">
+                <i class="ri-visa-line"></i>
+                <i class="ri-mastercard-line"></i>
+                <i class="ri-paypal-line"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

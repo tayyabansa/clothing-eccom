@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Queries & Knowledge | Aura & Loom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#121212', secondary: '#F9F8F6', accent: '#C5A059', 'text-main': '#1A1A1A', 'text-muted': '#64748B' },
+                    fontFamily: { sans: ['Outfit', 'sans-serif'], serif: ['Playfair Display', 'serif'] },
+                }
+            }
+        }
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-secondary text-text-main pt-32">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full z-50 py-6 px-12 flex items-center justify-between glass-nav">
+        <a href="index.html" class="text-3xl font-serif">Aura <span class="italic text-accent">&</span> Loom</a>
+        <div class="flex items-center space-x-12 text-[10px] uppercase tracking-widest font-bold">
+            <a href="shop.html">The Collection</a>
+            <a href="faq.html" class="border-b border-primary">Queries</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-6 py-24 md:py-40">
+        <header class="text-center mb-24 reveal">
+            <span class="text-[10px] uppercase tracking-[0.5em] text-accent font-bold mb-6 block">Assistance Center</span>
+            <h1 class="text-5xl md:text-7xl font-serif mb-8 italic">Common Queries</h1>
+            <p class="text-text-muted max-w-lg mx-auto leading-relaxed">Finding the perfect fit and understanding our heritage process. If your query remains unanswered, please contact our concierge.</p>
+        </header>
+
+        <section class="space-y-4">
+            <!-- Accordion 1 -->
+            <details class="group border-b border-black/5 reveal">
+                <summary class="flex justify-between items-center py-8 cursor-pointer list-none">
+                    <h3 class="text-xl md:text-2xl font-serif italic">How do I verify my sizing?</h3>
+                    <i class="ri-add-line text-2xl transition-transform group-open:rotate-45"></i>
+                </summary>
+                <div class="pb-12 text-sm text-text-muted leading-loose px-2">
+                    Our sizing follows standard European charts. For bespoke fits, we recommend professional measurements or contacting our size advisors via the 'Live Connect' feature on the product page.
+                </div>
+            </details>
+
+            <!-- Accordion 2 -->
+            <details class="group border-b border-black/5 reveal" style="transition-delay: 100ms;">
+                <summary class="flex justify-between items-center py-8 cursor-pointer list-none">
+                    <h3 class="text-xl md:text-2xl font-serif italic">What defines our 'Limited Release' policy?</h3>
+                    <i class="ri-add-line text-2xl transition-transform group-open:rotate-45"></i>
+                </summary>
+                <div class="pb-12 text-sm text-text-muted leading-loose px-2">
+                    To maintain the highest standards of ethics and exclusivity, we produce in limited quantities. Once a collection is sold out, it is rarely restocked in its exact form, ensuring your piece remains unique.
+                </div>
+            </details>
+
+            <!-- Accordion 3 -->
+            <details class="group border-b border-black/5 reveal" style="transition-delay: 200ms;">
+                <summary class="flex justify-between items-center py-8 cursor-pointer list-none">
+                    <h3 class="text-xl md:text-2xl font-serif italic">Do you offer international duties coverage?</h3>
+                    <i class="ri-add-line text-2xl transition-transform group-open:rotate-45"></i>
+                </summary>
+                <div class="pb-12 text-sm text-text-muted leading-loose px-2">
+                    For orders to the US, UK, and EU, all import duties and taxes are included at checkout. For other regions, please check our 'Shipping Narrative' page for specific country breakdowns.
+                </div>
+            </details>
+
+            <!-- Accordion 4 -->
+            <details class="group border-b border-black/5 reveal" style="transition-delay: 300ms;">
+                <summary class="flex justify-between items-center py-8 cursor-pointer list-none">
+                    <h3 class="text-xl md:text-2xl font-serif italic">Care instructions for heritage fabrics?</h3>
+                    <i class="ri-add-line text-2xl transition-transform group-open:rotate-45"></i>
+                </summary>
+                <div class="pb-12 text-sm text-text-muted leading-loose px-2">
+                    Most Aura & Loom pieces require professional dry cleaning. For daily maintenance, we recommend steaming at low heat and storing in the complimentary dust bags provided with your purchase.
+                </div>
+            </details>
+        </section>
+
+        <section class="mt-40 text-center reveal">
+            <h4 class="text-xl font-serif italic mb-8">Still seeking clarity?</h4>
+            <a href="contact.html" class="inline-block px-12 py-5 bg-primary text-white text-[10px] uppercase tracking-widest font-bold hover:bg-accent transition-all duration-700">Message The Concierge</a>
+        </section>
+    </main>
+
+    <footer class="bg-white py-12 px-6 border-t border-black/5 text-center text-[10px] tracking-widest uppercase text-text-muted">
+        © 2026 Aura & Loom - Knowledge Archive
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

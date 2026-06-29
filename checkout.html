@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Aura & Loom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#121212', secondary: '#F9F8F6', accent: '#C5A059', 'text-main': '#1A1A1A', 'text-muted': '#64748B' },
+                    fontFamily: { sans: ['Outfit', 'sans-serif'], serif: ['Playfair Display', 'serif'] },
+                }
+            }
+        }
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-secondary text-text-main pt-12">
+
+    <!-- Minimal Header -->
+    <header class="text-center py-12">
+        <a href="index.html" class="text-4xl font-serif">Aura & Loom</a>
+        <div class="mt-8 flex justify-center items-center space-x-12 text-[10px] uppercase tracking-widest font-bold opacity-30">
+            <span class="text-primary opacity-100 border-b border-primary pb-1">1. Logistics</span>
+            <span>2. Payment</span>
+            <span>3. Finalize</span>
+        </div>
+    </header>
+
+    <main class="max-w-[1200px] mx-auto px-6 py-12">
+        <div class="flex flex-col lg:flex-row gap-20">
+            
+            <!-- Left: Form -->
+            <div class="lg:w-3/5 reveal">
+                <section class="mb-16">
+                    <div class="flex justify-between items-end mb-10">
+                        <h2 class="text-3xl font-serif italic">Logistics</h2>
+                        <a href="login.html" class="text-[10px] underline tracking-widest text-text-muted hover:text-black">Already a member? Sign In</a>
+                    </div>
+                    
+                    <form class="space-y-8">
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="flex flex-col space-y-2">
+                                <label class="text-[10px] uppercase tracking-widest font-bold">Prénom (First Name)</label>
+                                <input type="text" class="bg-transparent border-b border-black/10 py-3 outline-none focus:border-black transition-all text-sm">
+                            </div>
+                            <div class="flex flex-col space-y-2">
+                                <label class="text-[10px] uppercase tracking-widest font-bold">Nom (Last Name)</label>
+                                <input type="text" class="bg-transparent border-b border-black/10 py-3 outline-none focus:border-black transition-all text-sm">
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest font-bold">Address Line</label>
+                            <input type="text" placeholder="House number and street name" class="bg-transparent border-b border-black/10 py-3 outline-none focus:border-black transition-all text-sm">
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-6">
+                            <div class="flex flex-col space-y-2">
+                                <label class="text-[10px] uppercase tracking-widest font-bold">City</label>
+                                <input type="text" class="bg-transparent border-b border-black/10 py-3 outline-none focus:border-black transition-all text-sm">
+                            </div>
+                            <div class="flex flex-col space-y-2">
+                                <label class="text-[10px] uppercase tracking-widest font-bold">Postal Code</label>
+                                <input type="text" class="bg-transparent border-b border-black/10 py-3 outline-none focus:border-black transition-all text-sm">
+                            </div>
+                            <div class="flex flex-col space-y-2">
+                                <label class="text-[10px] uppercase tracking-widest font-bold">Country</label>
+                                <select class="bg-transparent border-b border-black/10 py-3 outline-none focus:border-black transition-all text-sm">
+                                    <option>United States</option>
+                                    <option>France</option>
+                                    <option>United Kingdom</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col space-y-2">
+                            <label class="text-[10px] uppercase tracking-widest font-bold">Mobile Narrative (Phone)</label>
+                            <input type="tel" class="bg-transparent border-b border-black/10 py-3 outline-none focus:border-black transition-all text-sm">
+                        </div>
+
+                        <div class="pt-8">
+                            <h3 class="text-[11px] uppercase tracking-widest font-bold mb-6">Delivery Method</h3>
+                            <div class="space-y-4">
+                                <label class="flex items-center justify-between p-6 border border-black cursor-pointer group">
+                                    <div class="flex items-center space-x-4">
+                                        <div class="w-4 h-4 rounded-full border-4 border-primary"></div>
+                                        <div>
+                                            <p class="text-xs font-bold uppercase tracking-widest">Express Courier</p>
+                                            <p class="text-[10px] text-text-muted">Expected delivery: 2-3 Vintage Business Days</p>
+                                        </div>
+                                    </div>
+                                    <span class="text-[10px] uppercase font-bold text-accent">Complimentary</span>
+                                </label>
+                                <label class="flex items-center justify-between p-6 border border-black/10 opacity-50 cursor-not-allowed">
+                                    <div class="flex items-center space-x-4">
+                                        <div class="w-4 h-4 rounded-full border border-black/20"></div>
+                                        <div>
+                                            <p class="text-xs font-bold uppercase tracking-widest">Next Morning Priority</p>
+                                            <p class="text-[10px] text-text-muted">Order before 2 PM EST</p>
+                                        </div>
+                                    </div>
+                                    <span class="text-[10px] uppercase font-bold text-text-muted">+$45.00</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="pt-12">
+                            <button class="w-full bg-primary text-white py-6 text-[11px] uppercase tracking-[0.3em] font-bold hover:bg-accent transition-all duration-700 shadow-2xl">Proceed to Payment</button>
+                        </div>
+                    </form>
+                </section>
+            </div>
+
+            <!-- Right: Order Overview -->
+            <div class="lg:w-2/5 reveal" style="transition-delay: 300ms;">
+                <div class="bg-white p-8 md:p-12 border border-black/5 sticky top-12">
+                    <h2 class="text-2xl font-serif mb-10 italic">L'Ordre</h2>
+                    <div class="space-y-8 mb-12">
+                        <!-- Tiny Item -->
+                        <div class="flex space-x-4">
+                            <div class="w-20 aspect-[3/4] overflow-hidden bg-gray-100 flex-shrink-0">
+                                <img src="https://images.unsplash.com/photo-1594932224010-35384666f7f2?auto=format&fit=crop&q=80&w=1920" class="w-full h-full object-cover">
+                            </div>
+                            <div class="flex-1 flex flex-col justify-center">
+                                <h4 class="text-sm font-serif">Premium Linen Suit</h4>
+                                <p class="text-[9px] uppercase tracking-widest text-text-muted">Size: 48 / Qty: 1</p>
+                                <p class="text-xs font-medium mt-2">$1,250.00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6 text-xs text-text-muted border-t border-black/5 pt-8 mb-8">
+                        <div class="flex justify-between">
+                            <span>Merchandise Total</span>
+                            <span class="text-black">$1,250.00</span>
+                        </div>
+                        <div class="flex justify-between">
+                            <span>Logistics</span>
+                            <span class="text-accent uppercase text-[10px] font-bold">Complimentary</span>
+                        </div>
+                        <div class="flex justify-between items-end border-t border-black/5 pt-6 text-base text-black font-medium">
+                            <span class="font-serif italic text-lg">Total Due</span>
+                            <span>$1,250.00</span>
+                        </div>
+                    </div>
+
+                    <p class="text-[9px] text-text-muted text-center tracking-widest mt-8 uppercase leading-loose">
+                        Currency of settlement is USD. Taxes and duties calculated based on your jurisdiction. 
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="mt-24 py-12 text-center text-[10px] tracking-widest text-text-muted uppercase">
+        © 2026 Aura & Loom - Secure Checkout Environment
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

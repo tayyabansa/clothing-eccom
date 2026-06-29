@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Heritage | Aura & Loom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#121212', secondary: '#F9F8F6', accent: '#C5A059', 'text-main': '#1A1A1A', 'text-muted': '#64748B' },
+                    fontFamily: { sans: ['Outfit', 'sans-serif'], serif: ['Playfair Display', 'serif'] },
+                }
+            }
+        }
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-secondary text-text-main pt-32">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full z-50 py-6 px-12 flex items-center justify-between glass-nav">
+        <a href="index.html" class="text-3xl font-serif">Aura <span class="text-accent italic">&</span> Loom</a>
+        <div class="flex items-center space-x-12 text-[10px] uppercase tracking-widest font-bold">
+            <a href="shop.html">The Collection</a>
+            <a href="about.html" class="border-b border-primary">Our Heritage</a>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Bio -->
+        <section class="max-w-7xl mx-auto px-6 py-24 md:py-40 text-center">
+            <span class="text-[10px] uppercase tracking-[0.5em] text-accent font-bold mb-8 block reveal">Foundations of Elegance</span>
+            <h1 class="text-6xl md:text-9xl font-serif mb-16 italic reveal" style="transition-delay: 200ms;">The Maison Story</h1>
+            <div class="max-w-3xl mx-auto text-xl md:text-2xl text-text-muted leading-relaxed reveal" style="transition-delay: 400ms;">
+                "We don't create fashion. We weave legacies. Aura & Loom was born from a singular vision: to restore the sanctity of the garment in an age of fast consumption."
+            </div>
+        </section>
+
+        <!-- Image Split -->
+        <section class="flex flex-col md:flex-row h-screen">
+            <div class="w-full md:w-1/2 h-full overflow-hidden reveal">
+                <img src="https://images.unsplash.com/photo-1549439602-43ebca2327af?auto=format&fit=crop&q=80&w=2070" class="w-full h-full object-cover">
+            </div>
+            <div class="w-full md:w-1/2 h-full flex flex-col justify-center px-12 py-24 md:p-24 reveal" style="transition-delay: 200ms;">
+                <h2 class="text-4xl font-serif mb-8">Etically Woven. <br> Perfectly Tailored.</h2>
+                <p class="text-text-muted leading-loose mb-12">
+                    Every thread used in our atelier is sourced with absolute transparency. From the sustainable silk farms in the East to the heritage wool mills of Italy, we ensure that luxury never comes at the cost of the Earth.
+                </p>
+                <div class="grid grid-cols-2 gap-12 border-t border-black/5 pt-12">
+                    <div>
+                        <h4 class="text-2xl font-serif mb-2 italic">98%</h4>
+                        <p class="text-[10px] uppercase tracking-widest text-text-muted">Bio-based Materials</p>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-serif mb-2 italic">45+</h4>
+                        <p class="text-[10px] uppercase tracking-widest text-text-muted">Heritage Artisans</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Values Section -->
+        <section class="py-40 px-6 md:px-12 bg-white">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-24">
+                <div class="reveal">
+                    <span class="text-[10px] uppercase tracking-widest text-accent font-bold mb-6 block">01 / Originality</span>
+                    <h3 class="text-3xl font-serif mb-6">Unmatched Design</h3>
+                    <p class="text-sm text-text-muted leading-loose">We reject the trends of the moment in favor of silhouettes that will remain relevant for decades.</p>
+                </div>
+                <div class="reveal" style="transition-delay: 200ms;">
+                    <span class="text-[10px] uppercase tracking-widest text-accent font-bold mb-6 block">02 / Quality</span>
+                    <h3 class="text-3xl font-serif mb-6">Lifetime Garments</h3>
+                    <p class="text-sm text-text-muted leading-loose">A garment from Aura & Loom is an investment, built with double-stitched seams and premium linings.</p>
+                </div>
+                <div class="reveal" style="transition-delay: 400ms;">
+                    <span class="text-[10px] uppercase tracking-widest text-accent font-bold mb-6 block">03 / Community</span>
+                    <h3 class="text-3xl font-serif mb-6">The Inner Circle</h3>
+                    <p class="text-sm text-text-muted leading-loose">Our clients are partners in our journey toward a more conscious and beautiful world.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-primary text-white py-24 text-center">
+        <div class="max-w-2xl mx-auto px-6">
+            <h2 class="text-4xl font-serif italic mb-8">Ready to start your legacy?</h2>
+            <a href="shop.html" class="px-12 py-5 bg-white text-primary text-[10px] uppercase tracking-widest font-bold hover:bg-accent transition-all duration-700">Explore The Portfolio</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

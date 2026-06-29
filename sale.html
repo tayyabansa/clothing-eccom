@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Archive Sale | Aura & Loom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#121212', secondary: '#F9F8F6', accent: '#C5A059', 'text-main': '#1A1A1A', 'text-muted': '#64748B' },
+                    fontFamily: { sans: ['Outfit', 'sans-serif'], serif: ['Playfair Display', 'serif'] },
+                }
+            }
+        }
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-secondary text-text-main pt-32">
+
+    <nav class="fixed top-0 left-0 w-full z-50 py-6 px-12 flex items-center justify-between glass-nav">
+        <a href="index.html" class="text-3xl font-serif">Aura & Loom</a>
+        <a href="shop.html" class="text-[10px] uppercase tracking-widest font-bold">Full Collection</a>
+    </nav>
+
+    <main>
+        <header class="py-24 text-center reveal">
+            <h1 class="text-6xl md:text-8xl font-serif mb-8 italic text-accent">The Archive Sale</h1>
+            <p class="text-text-muted max-w-xl mx-auto leading-loose text-sm uppercase tracking-widest">Exceptional pieces from past narratives, curated for one final reveal. Up to 50% appreciation.</p>
+        </header>
+
+        <section class="max-w-[1600px] mx-auto px-6 pb-40 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="product-card reveal">
+                <div class="aspect-[3/4] overflow-hidden mb-6 relative group">
+                    <span class="absolute top-4 left-4 bg-accent text-white text-[8px] uppercase px-3 py-1.5 z-10 tracking-widest">-40% Sale</span>
+                    <img src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?auto=format&fit=crop&q=80&w=1920" class="w-full h-full object-cover grayscale brightness-90">
+                </div>
+                <h4 class="text-lg font-serif">Velvet Gown</h4>
+                <p class="text-sm font-medium"><span class="line-through text-text-muted mr-2">$1,450</span> $870.00</p>
+            </div>
+            <!-- More sale items... -->
+        </section>
+    </main>
+
+    <footer class="bg-primary text-white py-12 px-6 text-center text-[10px] tracking-widest uppercase">
+        © 2026 Aura & Loom - Archive Selection
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

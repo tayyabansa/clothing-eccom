@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Archive | Aura & Loom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#121212', secondary: '#F9F8F6', accent: '#C5A059', 'text-main': '#1A1A1A', 'text-muted': '#64748B' },
+                    fontFamily: { sans: ['Outfit', 'sans-serif'], serif: ['Playfair Display', 'serif'] },
+                }
+            }
+        }
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-secondary text-text-main pt-32">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full z-50 py-6 px-12 flex items-center justify-between glass-nav">
+        <a href="index.html" class="text-3xl font-serif">Aura & Loom</a>
+        <a href="profile.html" class="text-[10px] uppercase tracking-widest font-bold">Return to Dashboard</a>
+    </nav>
+
+    <main class="max-w-5xl mx-auto px-6 py-12 md:py-24">
+        <header class="mb-20 reveal">
+            <h1 class="text-5xl md:text-7xl font-serif italic mb-6">Archive of Acquisition</h1>
+            <p class="text-text-muted text-sm uppercase tracking-widest">Chronological history of your maison selections.</p>
+        </header>
+
+        <section class="space-y-12">
+            <!-- Order 1 -->
+            <div class="bg-white border border-black/5 p-8 md:p-12 reveal">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 pb-8 border-b border-black/5 gap-6">
+                    <div>
+                        <p class="text-[9px] uppercase tracking-[0.3em] text-text-muted mb-2">Order Finalized April 12, 2026</p>
+                        <h2 class="text-2xl font-serif italic">#AL-99821</h2>
+                    </div>
+                    <div class="flex items-center space-x-12">
+                        <div class="text-center">
+                            <p class="text-[9px] uppercase tracking-widest text-text-muted mb-1">Status</p>
+                            <p class="text-[10px] font-bold uppercase text-accent tracking-widest">En Route</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-[9px] uppercase tracking-widest text-text-muted mb-1">Total</p>
+                            <p class="text-sm font-medium">$1,250.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col md:flex-row gap-8">
+                    <div class="flex-1 flex space-x-6">
+                        <div class="w-24 h-32 bg-secondary overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1594932224010-35384666f7f2?auto=format&fit=crop&q=80&w=1920" class="w-full h-full object-cover">
+                        </div>
+                        <div class="flex flex-col justify-center">
+                            <h3 class="text-lg font-serif">Premium Linen Suit</h3>
+                            <p class="text-xs text-text-muted">Size: 48 / Bone</p>
+                            <a href="product.html" class="text-[9px] uppercase font-bold tracking-widest mt-4 border-b border-primary pb-1 self-start">Product Details</a>
+                        </div>
+                    </div>
+                    <div class="flex flex-col justify-center space-y-4">
+                        <button class="px-12 py-4 bg-primary text-white text-[10px] uppercase tracking-widest font-bold">Track Shipment</button>
+                        <button class="px-12 py-4 border border-black text-[10px] uppercase tracking-widest font-bold hover:bg-black hover:text-white transition-all">Support Inquiry</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Order 2 (Past) -->
+            <div class="bg-white border border-black/5 p-8 md:p-12 reveal opacity-60 grayscale hover:grayscale-0 hover:opacity-100 transition-all duration-700">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 pb-8 border-b border-black/5 gap-6">
+                    <div>
+                        <p class="text-[9px] uppercase tracking-[0.3em] text-text-muted mb-2">Order Finalized Jan 05, 2026</p>
+                        <h2 class="text-2xl font-serif italic">#AL-82104</h2>
+                    </div>
+                    <div class="flex items-center space-x-12">
+                        <div class="text-center">
+                            <p class="text-[9px] uppercase tracking-widest text-text-muted mb-1">Status</p>
+                            <p class="text-[10px] font-bold uppercase tracking-widest">Delivered</p>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-[9px] uppercase tracking-widest text-text-muted mb-1">Total</p>
+                            <p class="text-sm font-medium">$890.00</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="mt-24 py-12 text-center text-[10px] tracking-widest text-text-muted uppercase">
+        © 2026 Aura & Loom - Private Member Archive
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

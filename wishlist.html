@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saved Selections | Aura & Loom</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#121212', secondary: '#F9F8F6', accent: '#C5A059', 'text-main': '#1A1A1A', 'text-muted': '#64748B' },
+                    fontFamily: { sans: ['Outfit', 'sans-serif'], serif: ['Playfair Display', 'serif'] },
+                }
+            }
+        }
+    </script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-secondary text-text-main pt-32">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 w-full z-50 py-6 px-12 flex items-center justify-between glass-nav">
+        <a href="index.html" class="text-3xl font-serif">Aura & Loom</a>
+        <div class="flex items-center space-x-12 text-[10px] uppercase tracking-widest font-bold">
+            <a href="shop.html">The Collection</a>
+            <a href="wishlist.html" class="border-b border-primary relative">
+                Saved Selections
+                <span class="absolute -top-2 -right-4 bg-accent text-white text-[8px] w-4 h-4 flex items-center justify-center rounded-full">2</span>
+            </a>
+        </div>
+    </nav>
+
+    <main class="max-w-[1400px] mx-auto px-6 py-24 md:py-32">
+        <header class="mb-20 reveal">
+            <h1 class="text-5xl md:text-7xl font-serif italic mb-6">The Wishlist</h1>
+            <p class="text-text-muted text-sm uppercase tracking-widest">Garments that await your decision.</p>
+        </header>
+
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-8 gap-y-16">
+            <!-- Item 1 -->
+            <div class="product-card reveal">
+                <div class="relative group aspect-[3/4] overflow-hidden mb-6">
+                    <button class="absolute top-4 right-4 z-20 text-xl text-accent"><i class="ri-heart-fill"></i></button>
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=1920" class="w-full h-full object-cover">
+                    <div class="absolute bottom-4 left-4 right-4 translate-y-[120%] group-hover:translate-y-0 transition-transform duration-500">
+                        <button class="w-full bg-white text-primary text-[10px] uppercase tracking-widest py-3 font-bold hover:bg-black hover:text-white transition-all shadow-xl">Move to Bag</button>
+                    </div>
+                </div>
+                <h3 class="text-lg font-serif">The Cashmere Overcoat</h3>
+                <p class="text-sm font-medium">$890.00</p>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="product-card reveal" style="transition-delay: 100ms;">
+                <div class="relative group aspect-[3/4] overflow-hidden mb-6">
+                    <button class="absolute top-4 right-4 z-20 text-xl text-accent"><i class="ri-heart-fill"></i></button>
+                    <img src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?auto=format&fit=crop&q=80&w=1974" class="w-full h-full object-cover">
+                    <div class="absolute bottom-4 left-4 right-4 translate-y-[120%] group-hover:translate-y-0 transition-transform duration-500">
+                        <button class="w-full bg-white text-primary text-[10px] uppercase tracking-widest py-3 font-bold hover:bg-black hover:text-white transition-all shadow-xl">Move to Bag</button>
+                    </div>
+                </div>
+                <h3 class="text-lg font-serif">Velvet Midnight Gown</h3>
+                <p class="text-sm font-medium">$1,450.00</p>
+            </div>
+
+            <!-- Add more placeholders if needed OR leave as is -->
+        </div>
+
+        <!-- Empty State Hidden -->
+        <div class="hidden text-center py-40 reveal">
+            <i class="ri-heart-line text-6xl text-black/5 mb-8 block"></i>
+            <h2 class="text-2xl font-serif mb-6 italic">No silhouettes have been saved yet.</h2>
+            <a href="shop.html" class="px-12 py-4 bg-primary text-white text-[10px] uppercase tracking-widest font-bold">Discover Arrivals</a>
+        </div>
+    </main>
+
+    <footer class="mt-40 border-t border-black/5 py-12 text-center text-[10px] tracking-widest text-text-muted uppercase">
+        © 2026 Aura & Loom - Private Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
